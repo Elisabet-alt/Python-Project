@@ -1,0 +1,9 @@
+Elisabeth Lumban Tobing
+00000072804
+
+1. Dataset yang saya gunakan tentang gaji karyawan data sciencetist
+Tujuan dari penelitian ini adalah untuk mengetahui faktor-faktor yang mempengaruhi gaji data scientist.
+Untuk mencapai hal ini, digunakan kumpulan data yang berisi berbagai variabel  relevan.
+Laporan ini menjelaskan analisis eksplorasi yang dilakukan untuk memahami hubungan antara faktor-faktor ini dan gaji data scientist.
+link:
+https://www.kaggle.com/datasets/henryshan/2023-data-scientists-salary
